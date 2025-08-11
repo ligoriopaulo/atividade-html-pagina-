@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre mim</title>
+</head>
+<body> 
+
+    <h1>Paulo Ligorio</h1>
+
+    <p>Meu nome e Paulo Ligorio, Sou de Belo horizonte-Mg, sou estudante de analise e desenvolvimento de sistemas.
+       Gosto da area de tecnologia, mas também sei aproveita meu tempo livre, gosto de assistir a jogos de futebol,
+        assistir filme e series, e estudar   </p>
+    
+    <img src="images.pnj.jpg" alt="Escudo Cruzeiro" width="450">
+
+    <h1>Meus Hobbies</h1>
+
+    <ol>
+        <li>Jogar bola</li>
+        <li>Assistir filmes</li>
+        <li>Estudar </li>
+
+    </ol>
+
+    <h1>Site que gosto:</h1>
+
+    <a href="https://loja.cruzeiro.com.br/?srsltid=AfmBOopYqNi8PRG-Ta0u_3-u76XvhzuQvrfSo7hrk_71gvDu35mDfPlb" target="_blank"><button>Site</button></a>
+
+    </a>
+</body>
+</html>
